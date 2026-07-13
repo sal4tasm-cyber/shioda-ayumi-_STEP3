@@ -1,0 +1,167 @@
+/*全体のベース設定*/
+body {
+   font-family: Yo Gothic ,Helvetica,sans-serif;
+   background: color #faf8f5;
+
+   color:#333;
+   line-height: height 1.6;
+   margin:0;
+   padding: 0;
+}
+
+  /*全体の余白*/
+  main, section, header, footer, nav{
+   padding: 20px;
+  }
+ 
+  /*ヘッダーのデザイン*/
+  header {
+    background-color: #33652c;
+    color: white;
+    text-align: center;
+  }
+  
+  /*ナビゲーションのデザイン*/
+  nav{
+    padding: 10px 20px;
+  }
+  nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav li {
+    margin-right: 15px;
+  }
+
+  nav a {
+    text-decoration: none;
+    color: white;
+  }
+  
+  nav a:hover{
+    color: #333;
+    font-weight: bold;
+  }
+  
+/*各セクションの見出し*/
+  
+
+  section h2 {
+   text-align: center;
+   color:  #33652c;
+   border-bottom: 3px solid #b7dbb9;
+   padding-bottom: 5px;
+   margin-top: 30px;
+   margin-left: auto;
+   margin-right: auto;
+   width: fit-content;
+  }
+
+  section h3{
+    text-align: center;
+    margin: 40px;
+    font-weight: 400;
+    }
+
+/*画像の調整*/
+ img {
+   width: 70%;
+   height: auto;
+   border: 1px solid #ccc;
+   border-radius: 8%;
+   margin: 20px auto;
+   display:block;
+ }
+ .cafe-title{
+   text-align: center;
+ }
+
+ .menu-container{
+   display: flex ;
+   justify-content: center;
+   gap: 20px;
+   padding: 20px 0;
+   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ }
+
+ .menu-card:hover{
+   width: 220px;
+   text-align: center;
+   border:1px solid #ccc;
+   border-radius: 8px;
+   text-align: center;
+   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ }
+
+.menu-card:hover img{
+   width: 100%;
+   height: 140px;
+   object-fit:cover;
+   border-radius: 8px;
+   box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+ }
+
+/*フォームのスタイル*/
+ form{
+   margin-top: 20px;
+   text-align: center;
+ }
+
+ input[type="text"],
+ input[type="email"],
+ textarea,
+ select{
+   width: 300px;
+   padding: 10px;
+   margin-bottom: 15px;
+   border-radius: 4px;
+   cursor: pointer;
+   text-align: center;
+   display: block;
+   margin: 10px auto;
+   border: 1px solid #ccc;
+ }
+ form label{
+   display: block;
+   width: 350px;
+   margin: 0 auto 5px auto;
+   text-align: left;
+   font-size: 14px;
+   font-weight: normal;
+   padding-left: 15px;
+   box-sizing: border-box;
+ }
+
+ button{
+   background-color: #33652c;
+   color: white;
+   border: none;
+   padding: 10px 20px;
+   border-radius: 4px;
+   cursor: pointer;
+   width: 320px;
+ }
+
+ button:hover{
+   background-color: #1e3b1a;
+ }
+
+/*フッターのスタイル*/
+ footer{
+   background-color: #33652c;
+   color: white;
+   text-align: center;
+   padding: 20px 0;
+   margin-top: 40px;
+   max-width:100%;
+}
+
+ 
+  
+
+  
+
