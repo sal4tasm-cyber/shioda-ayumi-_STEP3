@@ -1,10 +1,10 @@
 /*全体のベース設定*/
 body {
-   font-family: Yo Gothic ,Helvetica,sans-serif;
-   background: color #faf8f5;
+   font-family: Yu Gothic ,Helvetica,sans-serif;
+   background-color: #faf8f5;
 
    color:#333;
-   line-height: height 1.6;
+   line-height: 1.6;
    margin:0;
    padding: 0;
 }
@@ -19,6 +19,10 @@ body {
     background-color: #33652c;
     color: white;
     text-align: center;
+  }
+
+  header p {
+    font-style: italic;
   }
   
   /*ナビゲーションのデザイン*/
@@ -85,23 +89,23 @@ body {
    justify-content: center;
    gap: 20px;
    padding: 20px 0;
-   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
  }
 
- .menu-card:hover{
+ .menu-card{
    width: 220px;
    text-align: center;
    border:1px solid #ccc;
    border-radius: 8px;
    text-align: center;
-   box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+ }
+ .menu-card h3{
+   height: 60px;
  }
 
 .menu-card:hover img{
    width: 100%;
    height: 140px;
    object-fit:cover;
-   border-radius: 8px;
    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
  }
 
@@ -143,7 +147,7 @@ body {
    padding: 10px 20px;
    border-radius: 4px;
    cursor: pointer;
-   width: 320px;
+   width: 300px;
  }
 
  button:hover{
